@@ -1,0 +1,1 @@
+from .face2mask import NODE_CLASS_MAPPINGS, NODE_DISPLAY_NAME_MAPPINGS  # noqa
