@@ -45,7 +45,7 @@ def detect_faces(image):
     return mask
 
 
-class FaceToMask:
+class FaceToMaskCopy:
     @classmethod
     def INPUT_TYPES(s):
         return {
@@ -74,5 +74,5 @@ class FaceToMask:
         return (mask,)
 
 
-NODE_CLASS_MAPPINGS = {"FaceToMask": FaceToMask}
-NODE_DISPLAY_NAME_MAPPINGS = {"FaceToMask": "Face To Mask(copy)"}
+NODE_CLASS_MAPPINGS = {"FaceToMaskCopy": FaceToMaskCopy}
+NODE_DISPLAY_NAME_MAPPINGS = {"FaceToMaskCopy": "Face To Mask(Copy)"}
